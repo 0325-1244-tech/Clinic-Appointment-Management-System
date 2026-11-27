@@ -46,4 +46,10 @@ docs/   Class diagrams and screenshots
 
 ## Group members
 
-Lovelyn Genovania, Jun Dave Ofrin, Yyah Jannah Pacia, Andrei Joseph Palis
+Andrei Joseph Palis, Lovelyn Genovania, Yyah Jannah Pacia, Jun Dave Ofrin
+
+## Presentation
+
+- Recorded presentation and system demo (YouTube): https://youtu.be/ajDjWt0SiZ0
+- Presentation slides (Canva): https://canva.link/gx4kn4frdr4sy2r
+- Documentation: `docs/CareConnect-Documentation.docx`

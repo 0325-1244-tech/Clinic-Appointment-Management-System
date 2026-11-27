@@ -5,10 +5,10 @@ Laguna State Polytechnic University
 
 | Group Members | Role / Contribution |
 |---|---|
-| Lovelyn Genovania | Project overview and objectives; patient registration (`Person`, `Patient`) and its validation; documentation |
-| Jun Dave Ofrin | Medical personnel classes (`MedicalStaff`, `Doctor`, `Dentist`, `Nurse`, `StaffFactory`); UML class diagrams |
-| Yyah Jannah Pacia | Appointment scheduling and records (`Appointment`, `ClinicService`, repositories); fee computation; automated tests |
-| Andrei Joseph Palis | Web interface (pages, dialogs, calendar, queue board); sign-in and roles; deployment on Render and Neon; system demo |
+| Andrei Joseph Palis | Project overview and objectives; documentation |
+| Lovelyn Genovania | Medical personnel classes (`Person`, `MedicalStaff`, `Doctor`, `Dentist`, `Nurse`); UML class diagrams |
+| Yyah Jannah Pacia | Appointment class, scheduling rules and records (`Appointment`, `ClinicService`, repositories); fee computation; automated tests |
+| Jun Dave Ofrin | Web interface (pages, dialogs, calendar, queue board); sign-in and roles; deployment on Render and Neon; system demonstration |
 
 > With the instructor's permission, this group has four members.
 >
@@ -834,13 +834,15 @@ same validation messages appear before anything is sent. The server checks every
 
 ## 9. Presentation Flow (7–10 minutes)
 
-The word-for-word script, with timings, who speaks when, and what to prepare before recording, is in
-`docs/PRESENTATION-SCRIPT.md`. In short:
+The script is in `docs/PRESENTATION-SCRIPT.md`. The recorded video runs 9:48:
 
 | Time | Part | Speaker |
 |---|---|---|
-| 0:00–2:00 | Title and members, project overview, objectives | Lovelyn Genovania |
-| 2:00–4:00 | Class diagram explanation; Inheritance and Abstraction | Jun Dave Ofrin |
-| 4:00–5:30 | Encapsulation and Polymorphism | Yyah Jannah Pacia |
-| 5:30–8:30 | System demonstration (3 minutes, on the live site) | Andrei Joseph Palis |
-| 8:30–9:30 | Conclusion and each member's contribution | All four |
+| 0:00–0:14 | Intro | — |
+| 0:14–2:06 | Title and members, project overview, objectives | Andrei Joseph Palis |
+| 2:06–4:39 | Class diagram explanation; Inheritance and Abstraction | Lovelyn Genovania |
+| 4:39–6:51 | Encapsulation and Polymorphism | Yyah Jannah Pacia |
+| 6:51–8:46 | System demonstration | Jun Dave Ofrin |
+| 8:46–9:48 | Conclusion and each member's contribution | Lovelyn, Yyah Jannah and Jun Dave |
+
+Recorded presentation (YouTube, unlisted): https://youtu.be/ajDjWt0SiZ0
